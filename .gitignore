@@ -1,0 +1,6 @@
+.DS_Store
+.claude/
+
+# nvim
+nvim/spell/
+nvim/.luarc.json

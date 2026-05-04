@@ -1,0 +1,47 @@
+# Catppuccin Mocha theme for git-delta.
+#
+# Append the contents of this file to your `~/.gitconfig`, or include it
+# with:
+#
+#     [include]
+#         path = /path/to/delta-catppuccin-mocha.gitconfig
+#
+# Requires:
+#   - delta  (https://github.com/dandavison/delta)
+#   - The "Catppuccin Mocha" syntax theme for `bat`/`delta`.  Install via:
+#       https://github.com/catppuccin/bat
+#
+
+[core]
+	pager = delta
+
+[interactive]
+	diffFilter = delta --color-only
+
+[delta]
+	features = catppuccin-mocha
+	navigate = true
+	light = false
+	line-numbers = true
+
+[delta "catppuccin-mocha"]
+	blame-palette = "#1e1e2e #181825 #11111b #313244 #45475a"
+	commit-decoration-style = "#f5e0dc" box
+	dark = true
+	file-decoration-style = "#cdd6f4"
+	file-style = "#cdd6f4"
+	hunk-header-decoration-style = "#cba6f7" box
+	hunk-header-file-style = "#f5e0dc"
+	hunk-header-line-number-style = bold "#fab387"
+	hunk-header-style = file line-number syntax
+	line-numbers-left-style = "#585b70"
+	line-numbers-minus-style = "#f38ba8"
+	line-numbers-plus-style = "#a6e3a1"
+	line-numbers-right-style = "#585b70"
+	line-numbers-zero-style = "#585b70"
+	minus-emph-style = syntax "#a13044"
+	minus-style = syntax "#581b27"
+	plus-emph-style = syntax "#1c7c47"
+	plus-style = syntax "#1c4630"
+	syntax-theme = "Catppuccin Mocha"
+	map-styles = bold purple => syntax "#494060", bold blue => syntax "#384361"
